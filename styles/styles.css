@@ -1,0 +1,68 @@
+* {
+    font-family: Helvetica, sans-serif;
+    color: seashell;
+    font-size: 22px;
+    background-color: black;
+    opacity: 0.9;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.logo {
+    height: 50px;
+    margin-left: 0.45rem;
+    width: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    height: 69px;
+    width: 100%;
+    align-items: center;
+    border-bottom: 1px solid seashell;
+    position: fixed;
+    z-index: 1;
+}
+
+.navbar {
+    list-style: none;
+    text-decoration: underline;
+    display: flex;
+    margin-right: 0.45rem;
+    justify-content: center;
+    text-wrap: nowrap;
+    gap: 1.5rem;
+}
+
+.navbar li {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+}
+
+.landing {
+    padding-top: 69px;
+    height: 700px;
+    background-image: url(/assets/images/img-mission-background.jpg);
+    width: 1200px;
+    justify-content: center;
+    overflow: hidden;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+}
+
+.mission {
+    height: 5rem;
+    width: 100%;
+    align-content: center;
+    opacity: 1;
+}
+
+h2 {
+    font-size: xx-large;
+    padding: 1rem;
+}
