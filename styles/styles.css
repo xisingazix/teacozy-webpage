@@ -23,7 +23,12 @@ nav {
     align-items: center;
     border-bottom: 1px solid seashell;
     position: fixed;
-    z-index: 1;
+    z-index: 1000;
+    top: 0;
+}
+
+body {
+    padding-top: 69px;
 }
 
 .navbar {
@@ -34,6 +39,7 @@ nav {
     justify-content: center;
     text-wrap: nowrap;
     gap: 1.5rem;
+
 }
 
 .navbar li {
@@ -43,16 +49,18 @@ nav {
 }
 
 .landing {
-    padding-top: 69px;
-    height: 700px;
+    height: 32rem; /*700px */
+    width: 54.5rem; /*1200px*/
     background-image: url(/assets/images/img-mission-background.jpg);
-    width: 1200px;
     justify-content: center;
     overflow: hidden;
     background-repeat: no-repeat;
-
+    background-size: cover;
     display: flex;
+    flex-direction: row;
     align-items: center;
+    margin: 0 auto;
+
 }
 
 .mission {
@@ -60,9 +68,61 @@ nav {
     width: 100%;
     align-content: center;
     opacity: 1;
+    flex-wrap: wrap;
+    margin: 0 auto;
 }
 
 h2 {
     font-size: xx-large;
-    padding: 1rem;
+    padding-bottom: 1rem;
+}
+
+.tom {
+    width: 100%;
+    padding: 7rem 0rem 5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.tom-heading{
+    display: flex;
+    margin: 0 auto;
+    height: 5rem;
+    width: 100%;
+    justify-content: center ;
+    flex-wrap: nowrap;
+    flex-direction: column;
+}
+
+.tom-container{
+    display: flex;
+    align-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin: auto;
+}
+
+.tom-container ul{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 46rem;/*1000px*/
+    border: 1px white;
+    gap: 2.27rem;
+}
+
+.tea-card{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    
+    border: 1px white solid;
+}
+.tom-img{
+    height: 9.1rem;
+    width: 13.6rem;
+    display: block;
+    overflow: hidden;
 }
