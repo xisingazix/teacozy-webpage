@@ -2,7 +2,6 @@
     font-family: Helvetica, sans-serif;
     color: seashell;
     font-size: 22px;
-    background-color: black;
     opacity: 0.9;
     text-align: center;
     margin: 0;
@@ -25,9 +24,11 @@ nav {
     position: fixed;
     z-index: 1000;
     top: 0;
+    background-color: black;
 }
 
 body {
+    background-color: black;
     padding-top: 69px;
 }
 
@@ -39,7 +40,6 @@ body {
     justify-content: center;
     text-wrap: nowrap;
     gap: 1.5rem;
-
 }
 
 .navbar li {
@@ -60,7 +60,6 @@ body {
     flex-direction: row;
     align-items: center;
     margin: 0 auto;
-
 }
 
 .mission {
@@ -70,6 +69,7 @@ body {
     opacity: 1;
     flex-wrap: wrap;
     margin: 0 auto;
+    background-color: black;
 }
 
 h2 {
@@ -117,12 +117,79 @@ h2 {
     display: flex;
     flex-direction: column;
     align-content: center;
-    
-    border: 1px white solid;
 }
 .tom-img{
     height: 9.1rem;
     width: 13.6rem;
     display: block;
     overflow: hidden;
+}
+
+.section-locations{
+    height: 32rem; 
+    width: 55rem; 
+    background-image: url(/assets/images/img-locations-background.jpg);
+    overflow: hidden;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0 auto;
+    opacity: 1;
+}
+
+.section-locations h2{
+    font: xx-large;
+    margin-top: 4rem;
+    padding: 1rem;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    opacity: 1;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+.location-container{
+    opacity: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.location-card {
+    display: inline-block;
+    width: 300px;
+    height: 250px;
+    background-color: black;
+    opacity: 1;
+    margin: 0 1rem;
+    align-content: center;
+}
+
+.location-container ul{
+    opacity: 1;
+}
+.location-card h3 {
+    font-size: x-large;
+}
+.location-card p{
+    margin-top: 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 2.5rem  ;
+}
+footer{
+    height: 200px;
+    width: auto;
+    line-height: 3rem;
+}
+footer h2{
+    font-size: xx-large;
+}
+
+.copyright{
+    display: flex;
+    margin: 1rem;
+    justify-content: flex-start;
+    align-items: flex-start;
+    align-content: flex-end;
 }
